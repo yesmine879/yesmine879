@@ -1,7 +1,8 @@
 # Bonjour, je suis Yesmine Cherif 👋
 
-Étudiante en **3ᵉ année de Licence Informatique à l’IIT**, passionnée par le **développement web**, les **applications mobiles**, l’**intelligence artificielle** et les **systèmes backend**.  
-Sur ce profil, vous trouverez une sélection de mes projets académiques et personnels, organisés par domaine.
+Étudiante en **1ʳᵉ année du cycle ingénieur en Génie Informatique à l’IIT**, passionnée par le **développement web**, les **applications mobiles**, l’**intelligence artificielle** et les **systèmes backend**.
+
+Sur ce profil, vous trouverez une sélection de mes projets académiques et personnels, illustrant mon parcours, mes compétences et mon intérêt pour les nouvelles technologies.
 
 ## Liens
 - **Portfolio** : [portfolio-yesmine.vercel.app](https://portfolio-yesmine.vercel.app)
